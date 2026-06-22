@@ -1,0 +1,11 @@
+/*.section-glow{
+    position: absolute;
+    width:clamp(449px, 50vw,679px);
+    height:clamp(449px, 50vw,679px);
+    background: #8EADD53D;
+    filter: blur(100px);
+    top: 0;
+    right: -200px;
+    pointer-events: none;
+    z-index: 0;
+}

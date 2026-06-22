@@ -1,0 +1,28 @@
+.navbar-nav {
+    gap: 44px;
+}
+.nav-title{
+    color: #272D38;
+    font-family: "Inter";
+    text-transform: uppercase;
+
+}
+.navbar{
+    margin-bottom: 6.0625rem;
+}
+.glow{
+    position: absolute;
+    width:clamp(449px, 50vw,679px);
+    height:clamp(449px, 50vw,679px);
+    background: #8EADD53D;
+    filter: blur(100px);
+    top: -324px;
+    left: -221px;
+    pointer-events: none;
+    z-index: -1;
+
+}
+.nav-link{
+    font-size: 1.125rem;
+    color: #272D38;
+}

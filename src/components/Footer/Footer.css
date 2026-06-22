@@ -1,0 +1,31 @@
+.footer-sec{
+    margin-top: 8.5rem !important;
+    background-color: #F6F6F6;
+
+}
+.footer-heading{
+    font-family: "Inter";
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #272d38;
+    padding-top: 6.5625 !important;
+    padding-bottom: 40px ;
+}
+ul{
+    list-style: none;
+}
+.footer-link{
+    text-decoration: none;
+    color: #272d38;
+    font-family: "Inter";
+    font-size: 1rem;
+    text-transform: capitalize;
+
+}
+.footer-copyright{
+    padding-top: 6.875rem;
+    font-family: "Inter";
+    font-weight: 300;
+    font-size: 1rem;
+
+}

@@ -1,0 +1,59 @@
+.testimonials-sec{
+    margin-top: 136px;
+}
+.testimonials-label{
+    font-family: "Inter";
+    font-size: 16px;
+    line-height: 27.5px;
+    text-transform: capitalize;
+    color: #272D38;
+}
+.testimonials-title{
+    font-family: "Inter";
+    font-size: 48px;
+    text-transform:capitalize;
+}
+.testimonial-card{
+    background: #F6F6F6;
+    border: 1px solid #DEDCDB80;
+    border-radius: 20px;
+    max-width: 345px;
+    text-align: center;
+}
+.testimonial-avatar{
+    width: 129px;
+    border-radius: 50%;
+    margin-top: 32px;
+    margin-bottom: 8px;
+}
+.testimonial-name{
+    font-family: "Inter";
+    font-size: 1.125rem;
+    text-transform: capitalize;
+    color: #272D38;
+}
+.testimonial-text{
+    font-family: "Inter";
+    font-size: 14px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #272D38;
+    padding: 27px 32px 32px 32px;
+}
+
+    
+.testimonial-carousel .carousel-indicators button{
+    position: relative;
+    margin-top: 1.5rem;
+    bottom: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 3px solid #8EADD5;
+}
+.testimonial-carousel .carousel-indicators button.active{
+    background-color: #8EADD5;
+    width:24px;
+    height: 24px;
+}
